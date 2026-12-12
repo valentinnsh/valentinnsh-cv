@@ -118,7 +118,7 @@ export const profiles: Record<Locale, Profile> = {
     remote: 'Remote',
     location: 'Remote · Worldwide',
     avatarUrl: 'https://avatars.githubusercontent.com/valentinnsh',
-    summaryLead: 'Senior fullstack developer and tech lead at versta.io, a B2B logistics platform (~30 microservices). I own the platform’s top-level architecture, core evolution, and production reliability.',
+    summaryLead: 'Senior fullstack developer and tech lead at versta.io, a B2B logistics platform. I own the platform’s top-level architecture, core evolution, and production reliability.',
     summaryTagline: 'Four years of professional experience with C#/.NET and React. In 2026, I launched the company’s centralized auth and SSO service, rolled out agentic development backed by strict static analysis, and established delivery workflows across a 10-person team before focusing full-time on technical leadership.',
     highlights: [
       { id: 'identity', text: 'Centralized Auth & SSO: OAuth 2.0/OIDC, AD FS, 2FA' },
@@ -356,7 +356,7 @@ export const profiles: Record<Locale, Profile> = {
     remote: 'Удалённо',
     location: 'Удалённая работа',
     avatarUrl: 'https://avatars.githubusercontent.com/valentinnsh',
-    summaryLead: 'Ведущий разработчик в versta.io, B2B-платформе для логистики (~30 микросервисов). Определяю развитие ядра платформы, отвечаю за верхнеуровневую архитектуру и за продакшен.',
+    summaryLead: 'Ведущий разработчик в versta.io, B2B-платформе для логистики. Определяю развитие ядра платформы, отвечаю за верхнеуровневую архитектуру и за продакшен.',
     summaryTagline: 'Четыре года коммерческой разработки на C#/.NET и React. В 2026 году запустил единый сервис аутентификации и SSO, внедрил разработку с ИИ-агентами под контролем статического анализа и выстроил процессы в команде из 10 человек, после чего сосредоточился на техническом лидерстве.',
     highlights: [
       { id: 'identity', text: 'Единый сервис входа и SSO: OAuth 2.0/OIDC, AD FS, 2FA' },
