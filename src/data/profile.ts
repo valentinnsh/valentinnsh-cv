@@ -189,9 +189,9 @@ export const profiles: Record<Locale, Profile> = {
         dates: 'June 2024 — present',
         employer: 'versta.io',
         title: 'Senior Fullstack Developer',
-        description: 'B2B platform for comparing delivery options across logistics providers, placing and tracking orders, automating customer-specific workflows, and exchanging electronic shipping documents.',
+        description: 'B2B platform connecting 30 logistics carriers and 4 EDI providers: delivery comparison, order placement and tracking, customer-specific workflow automation, and electronic shipping documents.',
         details: [
-          'Designed the centralized auth and SSO service, integrated 30 logistics carriers and 4 EDI providers over their APIs, and moved pickup-point search to a PostGIS service. Resolved recurring Kafka consumer overloads by fixing client-wrapper and configuration issues, isolating heavy workloads, adding DLQs, and switching critical services to manual offset commits.',
+          'Designed the centralized auth and SSO service, built new and evolved existing API integrations with logistics carriers and EDI providers, and moved pickup-point search to a PostGIS service. Resolved recurring Kafka consumer overloads by fixing client-wrapper and configuration issues, isolating heavy workloads, adding DLQs, and switching critical services to manual offset commits.',
           'Rebuilt frontend and public API delivery for zero-downtime releases, unified observability on OpenTelemetry, and introduced AI tooling into engineering workflows and the product. From February to September 2026, led a cross-functional team (6 developers, 2 QA, 2 analysts), established review and QA workflows, and hired two engineers.',
         ],
       },
@@ -266,7 +266,7 @@ export const profiles: Record<Locale, Profile> = {
           company: 'versta.io',
           role: 'Senior Fullstack Developer',
           dates: 'June 2024 — Present',
-          meta: 'B2B logistics platform: delivery comparison, ordering, tracking, and electronic documents',
+          meta: 'B2B logistics platform (30 carriers, 4 EDI providers): delivery comparison, ordering, tracking, and shipping EDI',
           highlights: [
             {
               label: 'Auth & SSO service',
@@ -274,7 +274,7 @@ export const profiles: Record<Locale, Profile> = {
             },
             {
               label: 'Integrations & Kafka',
-              text: 'Integrated 30 logistics carriers and 4 EDI providers; moved pickup-point search to PostGIS. Fixed recurring Kafka consumer overloads via client-wrapper/config fixes, workload isolation, DLQs, and manual offset commits.',
+              text: 'Built new and evolved existing API integrations with logistics carriers and EDI providers; moved pickup-point search to PostGIS. Fixed recurring Kafka consumer overloads via client-wrapper/config fixes, workload isolation, DLQs, and manual offset commits.',
             },
             {
               label: 'Applied AI',
@@ -427,9 +427,9 @@ export const profiles: Record<Locale, Profile> = {
         dates: 'Июнь 2024 — настоящее время',
         employer: 'versta.io / ООО «Цифровая логистика»',
         title: 'Ведущий fullstack-разработчик',
-        description: 'B2B-платформа для сравнения вариантов доставки у разных логистических операторов, оформления и отслеживания заказов, автоматизации процессов под клиента и электронного документооборота по перевозкам.',
+        description: 'B2B-платформа, объединяющая 30 транспортных компаний и 4 операторов ЭДО: сравнение условий доставки, оформление и отслеживание заказов, автоматизация процессов под клиента и электронный документооборот по перевозкам.',
         details: [
-          'Спроектировал единый сервис аутентификации и SSO, интегрировал по API 30 транспортных компаний и 4 операторов ЭДО, вынес поиск пунктов выдачи в геосервис на PostGIS. Устранил регулярные перегрузки консьюмеров Kafka: исправил конфигурацию и внутреннюю обёртку клиента, изолировал тяжёлые нагрузки, добавил DLQ и перевёл критичные сервисы на ручной коммит оффсетов.',
+          'Спроектировал единый сервис аутентификации и SSO, разрабатывал новые и развивал существующие API-интеграции с транспортными компаниями и операторами ЭДО, вынес поиск пунктов выдачи в геосервис на PostGIS. Устранил регулярные перегрузки консьюмеров Kafka: исправил конфигурацию и внутреннюю обёртку клиента, изолировал тяжёлые нагрузки, добавил DLQ и перевёл критичные сервисы на ручной коммит оффсетов.',
           'Перестроил сборку и zero-downtime деплой фронтенда и публичного API, перевёл сервисы на единый стек телеметрии (OpenTelemetry) и внедрил ИИ-инструменты в разработку и продукт. С февраля по сентябрь 2026 года руководил кросс-функциональной командой (6 разработчиков, 2 QA, 2 аналитика): выстроил процессы ревью и тестирования и нанял двух разработчиков.',
         ],
       },
@@ -504,7 +504,7 @@ export const profiles: Record<Locale, Profile> = {
           company: 'versta.io / ООО «Цифровая логистика»',
           role: 'Ведущий fullstack-разработчик',
           dates: 'Июнь 2024 — настоящее время',
-          meta: 'B2B-платформа логистики: сравнение доставки, оформление и отслеживание заказов, ЭДО',
+          meta: 'B2B-платформа логистики (30 транспортных компаний, 4 оператора ЭДО): сравнение доставки, заказы, ЭДО',
           highlights: [
             {
               label: 'Аутентификация и SSO',
@@ -512,7 +512,7 @@ export const profiles: Record<Locale, Profile> = {
             },
             {
               label: 'Интеграции и Kafka',
-              text: 'Интегрировал 30 транспортных компаний и 4 операторов ЭДО; перенёс геопоиск ПВЗ на PostGIS. Устранил перегрузки консьюмеров Kafka: исправил конфигурацию и обёртку клиента, изолировал тяжёлые нагрузки, добавил DLQ и ручной коммит оффсетов.',
+              text: 'Разрабатывал новые и развивал существующие API-интеграции с перевозчиками и операторами ЭДО; перенёс геопоиск ПВЗ на PostGIS. Устранил перегрузки консьюмеров Kafka: исправил конфигурацию и обёртку клиента, изолировал тяжёлые нагрузки, добавил DLQ и ручной коммит оффсетов.',
             },
             {
               label: 'Прикладной ИИ',
