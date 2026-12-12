@@ -64,10 +64,10 @@ test('complete content and language links work without JavaScript', async ({ bro
   await page.goto('./');
   await page.getByRole('link', { name: 'Русский' }).click();
   await expect(page.locator('h1')).toHaveText('Валентин Шишкин');
-  await expect(page.locator('#kafka')).toContainText('В течение нескольких месяцев после изменений');
+  await expect(page.locator('#frontend')).toContainText('Обновления фронтенда теперь можно выкатывать в любое время.');
   await page.locator('.locale-switcher a[data-language="en"]').click();
   await expect(page.locator('h1')).toHaveText('Valentine Shishkin');
-  await expect(page.locator('#kafka')).toContainText('No related overload alerts occurred for several months after the changes.');
+  await expect(page.locator('#frontend')).toContainText('Frontend updates can go out at any time of day.');
   await expect(page.locator('#contact a[href^="mailto:"]')).toBeVisible();
   await context.close();
 });
@@ -145,7 +145,7 @@ test('keyboard navigation, anchors, contacts, and metadata', async ({ page }) =>
   await expect(page.locator('#contact a[href="mailto:valentinnsh@gmail.com"]')).toHaveCount(1);
   await expect(page.locator('#contact a[href="https://t.me/valentinnsh"]')).toHaveCount(1);
   await expect(page.locator('#contact a[href="https://github.com/valentinnsh"]')).toHaveCount(1);
-  await expect(page).toHaveTitle('Valentine Shishkin — Fullstack Software Engineer');
+  await expect(page).toHaveTitle('Valentine Shishkin — Senior Fullstack Developer');
   if (process.env.SITE_URL) {
     const origin = process.env.SITE_URL.replace(/\/$/, '');
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `${origin}${base}en/`);
